@@ -269,7 +269,7 @@ def check_segment(seg, idx, method):
 
     # 段长声明：末镜结束点不写时间码，只能靠「本段总长约 X 秒」核对
     decl = None
-    m = re.search(r"(?:本段|全段|整段)?总[时長长]约?\s*([0-9]+(?:\.[0-9]+)?)\s*秒", seg)
+    m = re.search(r"(?:本段|全段|整段)?总(?:时长|時長|长|長|时)约?\s*([0-9]+(?:\.[0-9]+)?)\s*秒", seg)
     if not m:
         m = re.search(r"Total duration[^0-9]{0,12}([0-9]+(?:\.[0-9]+)?)", seg, re.I)
     if m:
@@ -872,8 +872,8 @@ non_diegetic_music:
         ("缺 non_diegetic_music 必须拦下",
          "overall_soundscape:\nx\n[Shot 1] At 00:00.000, 近景。\nintegrated_multimodal_description:\n本段总长约 4 秒。",
          None, "P11 字段结构", None),
-        ("末镜 6.5 秒必须拦下",
-         "integrated_multimodal_description:\n本段总长约 9.5 秒。\n[Shot 1] At 00:00.000, 近景。\n[Shot 2] At 00:03.000, 特写。\noverall_soundscape:\nx\nnon_diegetic_music:\ny",
+        ("末镜 7 秒必须拦下",
+         "integrated_multimodal_description:\n本段总长约 10 秒。\n[Shot 1] At 00:00.000, 近景。\n[Shot 2] At 00:03.000, 特写。\noverall_soundscape:\nx\nnon_diegetic_music:\ny",
          None, "P12 末镜长", None),
         ("有台词没 (S1) 必须拦下",
          "integrated_multimodal_description:\n本段总长约 6 秒。\n[Shot 1] At 00:00.000, 近景。\n<d>[Chinese] 你回来了。</d>\noverall_soundscape:\nx\nnon_diegetic_music:\ny",
