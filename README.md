@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/github/stars/ChinaYouShen/ai-short-drama?style=for-the-badge&logo=github&color=E8C45A" alt="Stars" />
-  <img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v1.9.0-8A2BE2?style=for-the-badge" alt="版本" />
+  <img src="https://img.shields.io/github/v/release/ChinaYouShen/ai-short-drama?style=for-the-badge&color=8A2BE2&label=%E7%89%88%E6%9C%AC" alt="版本" />
   <img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge" alt="License" />
 </p>
 
@@ -14,6 +14,8 @@
 </p>
 
 给会读文件的 AI 用的一套短剧规矩。它不装软件、不调接口，只负责把你想要的东西写成能直接用的文字和提示词。
+
+**下载**：[最新版压缩包](https://github.com/ChinaYouShen/ai-short-drama/releases/latest)（Assets 里的 Source code (zip)）。旧版本页仅留档，不要从那里下。
 
 如果这个包帮你省了时间，点个 Star 就行，不用别的。
 
