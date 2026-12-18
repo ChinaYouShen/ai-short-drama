@@ -33,10 +33,12 @@
 
 用户要求必杀技、大招、喊招式、法相、能量特效、招式还原时，先读 [vfx.md](vfx.md) 判范式，再按其中路由取模块；必杀技以外的普通武戏不走这条。
 
-动作设计读取 [flow.md](rules.md)，并只加载当前动作载体对应的模块。动作能不能拍成、打斗接触怎么写、固定机位要写满哪三件事，读 [generability.md](rules.md)。
+动笔前先定档：这一场打的是人、兵器、能量还是天地，按 [tier.md](tier.md) 四档判据落一档，全篇不越级，再往下写。
+动作设计读取 [flow.md](rules.md)，并只加载当前动作载体对应的模块。写走位与打哪儿读 [space.md](space.md)，四锚点、四维借力、六靶区轮换三件事在分镜之前定完。动作能不能拍成、打斗接触怎么写、固定机位要写满哪三件事，读 [generability.md](rules.md)。
 制作分镜时读取 [basics.md](basics.md)，只加载选定的分镜方式。
 H3 镜头应用 [镜头语言](../prompt.md)；只有涉及跨镜、跨段或声音时才读取 [跨镜承接](rules.md) 或 [声音](rules.md)。
 输出 H3 提示词前按 [validation.md](validation.md) 检查当前交付内容；用户只要求讨论或草拟招式时不要求先走完分镜流程。
+用户拿成片来说「哪里不对」「只改这一段」「照着这条片复刻」时读 [diagnose.md](diagnose.md)，按症状表定位到具体那一句，只改那一句。
 
 ## 选择与文件
 
@@ -52,6 +54,9 @@ H3 镜头应用 [镜头语言](../prompt.md)；只有涉及跨镜、跨段或声
 | 续接 | [basics.md](basics.md) |
 | 多人交锋 | [basics.md](basics.md) |
 | 必杀技、大招、喊招、法相与能量特效 | [vfx.md](vfx.md) |
+| 这一场该有多大的能量、会不会越级 | [tier.md](tier.md) |
+| 走位、借地形、每一击打哪个部位 | [space.md](space.md) |
+| 成片不对、只改一段、从片子反推 | [diagnose.md](diagnose.md) |
 | 法相或幻影层 | ultimate/aura.md |
 | 必杀技配色 | ultimate/palette.md |
 | 连打、命中与收束 | ultimate/finisher.md |
