@@ -34,6 +34,8 @@
 用户要求必杀技、大招、喊招式、法相、能量特效、招式还原时，先读 [vfx.md](vfx.md) 判范式，再按其中路由取模块；必杀技以外的普通武戏不走这条。
 
 动笔前先定档：这一场打的是人、兵器、能量还是天地，按 [tier.md](tier.md) 四档判据落一档，全篇不越级，再往下写。
+选派与选属性各读一页：[schools.md](schools.md) 给这一派的重心、发力链、有效距离与模型易错点，[elements.md](elements.md) 给这一属性的主体形态、三阶色、消散方式与画歪修法。定派在选招之前，选属性在定档之后。
+定了档再定派：从 [schools.md](schools.md) 取该派的重心、发力链、有效距离与模型易错点，写进人物段；派定完才去 catalog 选招。
 动作设计读取 [flow.md](rules.md)，并只加载当前动作载体对应的模块。写走位与打哪儿读 [space.md](space.md)，四锚点、四维借力、六靶区轮换三件事在分镜之前定完。动作能不能拍成、打斗接触怎么写、固定机位要写满哪三件事，读 [generability.md](rules.md)。
 制作分镜时读取 [basics.md](basics.md)，只加载选定的分镜方式。
 H3 镜头应用 [镜头语言](../prompt.md)；只有涉及跨镜、跨段或声音时才读取 [跨镜承接](rules.md) 或 [声音](rules.md)。
@@ -55,6 +57,10 @@ H3 镜头应用 [镜头语言](../prompt.md)；只有涉及跨镜、跨段或声
 | 多人交锋 | [basics.md](basics.md) |
 | 必杀技、大招、喊招、法相与能量特效 | [vfx.md](vfx.md) |
 | 这一场该有多大的能量、会不会越级 | [tier.md](tier.md) |
+| 这一派的人怎么动、重心与发力链 | [schools.md](schools.md) |
+| 火冰雷风这些属性到底画成什么样 | [elements.md](elements.md) |
+| 这一派的人怎么站、怎么发力、隔多远 | [schools.md](schools.md) |
+| 火冰雷风的材质、色值、咋散掉 | [elements.md](elements.md) |
 | 走位、借地形、每一击打哪个部位 | [space.md](space.md) |
 | 成片不对、只改一段、从片子反推 | [diagnose.md](diagnose.md) |
 | 法相或幻影层 | ultimate/aura.md |
