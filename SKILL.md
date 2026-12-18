@@ -1,8 +1,8 @@
 ---
 name: ai-short-drama
-description: 按用户当前要的产物创建或检查短剧、漫剧、人物与场景资产、剧本、对白、钩子、分镜、图片提示词、H3 文戏武戏提示词；阶段可跳过，只加载当前任务需要的文件。关键词：短剧、漫剧、分镜、文戏、武戏、必杀技、降龙十八掌、H3 提示词、多参考 Ref2VA、首尾帧、战力分档、走位、改片。
+description: 按用户当前要的产物创建或检查短剧、漫剧、人物与场景资产、剧本、对白、钩子、分镜、图片提示词、H3 文戏武戏提示词；阶段可跳过，只加载当前任务需要的文件。关键词：短剧、漫剧、分镜、文戏、武戏、必杀技、降龙十八掌、H3 提示词、多参考 Ref2VA、首尾帧、战力分档、走位、改片、门派发力、属性材质。
 metadata:
-  version: "2.1.0"
+  version: "2.2.0"
   maintainer: YS
   language: zh-CN
 ---
@@ -45,6 +45,10 @@ metadata:
 | 算生成次数、素材上限、交付关卡、平台口径 | [references/cost.md](references/cost.md) |
 | 武戏总则、动作配速、画面可生成性 | [references/wuxi/rules.md](references/wuxi/rules.md) |
 | 这一场能量多大、会不会写越级 | [references/wuxi/tier.md](references/wuxi/tier.md) |
+| 太极、咏春、八极这些门派怎么动 | [references/wuxi/schools.md](references/wuxi/schools.md) |
+| 火冰雷风画成什么样、为什么显廉价 | [references/wuxi/elements.md](references/wuxi/elements.md) |
+| 这一派怎么站、力气怎么传、隔多远打 | [references/wuxi/schools.md](references/wuxi/schools.md) |
+| 火冰雷风的材质、色值、怎么消散 | [references/wuxi/elements.md](references/wuxi/elements.md) |
 | 走位、借地形、每一击打哪个部位 | [references/wuxi/space.md](references/wuxi/space.md) |
 | 片子不对、只改一段、照片子反推 | [references/wuxi/diagnose.md](references/wuxi/diagnose.md) |
 | 特效总则、三类型五要素、破坏三栏 | [references/wuxi/vfx.md](references/wuxi/vfx.md) |
