@@ -20,6 +20,9 @@
 | 十、图像与视频提示词 | 静帧、首尾帧、分段、多模型口径 | [story.md](story.md)、[prompt.md](prompt.md)、[prompt.md](prompt.md) | 已覆盖 |
 | 十（补）、运镜选型 | 这一镜怎么动、能不能动、动了会不会打架 | [yunjing.md](yunjing.md) | v1.9.0 新增，70 条 |
 | 十一、武戏与特效 | 招式参数、特效主体、破坏三栏、命中条件 | [wuxi/rules.md](wuxi/rules.md)、references/wuxi/vfx.md | 已覆盖，221 条 |
+| 十一（补）、战力分档 | 打的是人、兵器、能量还是天地，越级怎么修 | [wuxi/tier.md](wuxi/tier.md) | v2.1.0 新增，四档 |
+| 十一（补）、走位与打点 | 四锚点游斗、四维借力、六靶区轮换 | [wuxi/space.md](wuxi/space.md) | v2.1.0 新增 |
+| 十一（补）、故障与改片 | 成片症状定位、局部改片、抽帧反推、版权拦截 | [wuxi/diagnose.md](wuxi/diagnose.md) | v2.1.0 新增，21 条 |
 | 十二、成片反拆 | 从参考片拆剧情、逐镜与风格 | [story.md](story.md) | v1.6.1 新增 |
 | 十三、预算与交付 | 生成次数、素材上限、确认关卡、止损 | [cost.md](cost.md) | v1.6.0 新增 |
 
