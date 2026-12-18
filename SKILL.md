@@ -1,8 +1,8 @@
 ---
 name: ai-short-drama
-description: 按用户当前要的产物创建或检查短剧、漫剧、人物与场景资产、剧本、对白、钩子、分镜、图片提示词、H3 文戏武戏提示词；阶段可跳过，只加载当前任务需要的文件。关键词：短剧、漫剧、分镜、文戏、武戏、必杀技、降龙十八掌、H3 提示词、多参考 Ref2VA、首尾帧。
+description: 按用户当前要的产物创建或检查短剧、漫剧、人物与场景资产、剧本、对白、钩子、分镜、图片提示词、H3 文戏武戏提示词；阶段可跳过，只加载当前任务需要的文件。关键词：短剧、漫剧、分镜、文戏、武戏、必杀技、降龙十八掌、H3 提示词、多参考 Ref2VA、首尾帧、战力分档、走位、改片。
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   maintainer: YS
   language: zh-CN
 ---
@@ -44,6 +44,9 @@ metadata:
 | 文戏细则（对白、表演、关系、风格） | [references/wenxi/rules.md](references/wenxi/rules.md) |
 | 算生成次数、素材上限、交付关卡、平台口径 | [references/cost.md](references/cost.md) |
 | 武戏总则、动作配速、画面可生成性 | [references/wuxi/rules.md](references/wuxi/rules.md) |
+| 这一场能量多大、会不会写越级 | [references/wuxi/tier.md](references/wuxi/tier.md) |
+| 走位、借地形、每一击打哪个部位 | [references/wuxi/space.md](references/wuxi/space.md) |
+| 片子不对、只改一段、照片子反推 | [references/wuxi/diagnose.md](references/wuxi/diagnose.md) |
 | 特效总则、三类型五要素、破坏三栏 | [references/wuxi/vfx.md](references/wuxi/vfx.md) |
 | 选门派、选招、查招式参数 | [references/wuxi/catalog/index.md](references/wuxi/catalog/index.md) |
 | 查能力边界与未覆盖项 | [references/map.md](references/map.md) |
@@ -117,6 +120,8 @@ non_diegetic_music: 无配乐，仅一记极轻的鼓点落在 06.500 秒收掌�
 4. **法相比例是硬参数**。起手 1.0、压上 1.2、收束 1.4～1.5，写进提示词模型才会做出体量变化；不写，龙就是一条固定大小的贴图。
 
 换成「飞龙在天」就把起手改成跃起、落幅改成自上而下砸掌，最小 7 秒；换成「见龙在田」是侧向切入、5 秒。十八掌的层、秒数、可连段见 [references/wuxi/cases/xianglong.md](references/wuxi/cases/xianglong.md)。
+
+这一段属于 L3：能量离体成龙，环境对掌风有响应。换成 L1 的擂台戏，金龙一律不能出现，力量只到肌肉绷起、汗雾喷出、脚跟磕在台边；档位判据与越级修法见 [references/wuxi/tier.md](references/wuxi/tier.md)，走位与打哪个部位见 [references/wuxi/space.md](references/wuxi/space.md)。
 
 ## 用户不知道从哪一步开始时
 
