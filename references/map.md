@@ -23,6 +23,10 @@
 | 十一（补）、战力分档 | 打的是人、兵器、能量还是天地，越级怎么修 | [wuxi/tier.md](wuxi/tier.md) | v2.1.0 新增，四档 |
 | 十一（补）、走位与打点 | 四锚点游斗、四维借力、六靶区轮换 | [wuxi/space.md](wuxi/space.md) | v2.1.0 新增 |
 | 十一（补）、故障与改片 | 成片症状定位、局部改片、抽帧反推、版权拦截 | [wuxi/diagnose.md](wuxi/diagnose.md) | v2.1.0 新增，21 条 |
+| 十一（补）、流派身体几何 | 重心、发力链、有效距离、模型易错点 | [wuxi/schools.md](wuxi/schools.md) | v2.2.0 新增，30 派 |
+| 十一（补）、属性与材质 | 十八种属性的形态、三阶色、消散、画歪修法 | [wuxi/elements.md](wuxi/elements.md) | v2.2.0 新增，18 属性 |
+| 十一（补）、流派身体几何 | 重心、发力链、有效距离、模型易错点 | [wuxi/schools.md](wuxi/schools.md) | v2.2.0 新增，31 张 |
+| 十一（补）、属性与材质 | 十八种属性的形态、色值、消散、对撞 | [wuxi/elements.md](wuxi/elements.md) | v2.2.0 新增，18 种 |
 | 十二、成片反拆 | 从参考片拆剧情、逐镜与风格 | [story.md](story.md) | v1.6.1 新增 |
 | 十三、预算与交付 | 生成次数、素材上限、确认关卡、止损 | [cost.md](cost.md) | v1.6.0 新增 |
 
