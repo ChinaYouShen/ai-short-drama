@@ -1,8 +1,8 @@
 ---
 name: ai-short-drama
-description: 按用户当前要的产物创建或检查短剧、漫剧、人物与场景资产、剧本、对白、钩子、分镜、图片提示词、H3 文戏武戏提示词；阶段可跳过，只加载当前任务需要的文件。关键词：短剧、漫剧、分镜、文戏、武戏、必杀技、降龙十八掌、H3 提示词、多参考 Ref2VA、首尾帧、战力分档、走位、改片、门派发力、属性材质。
+description: 按用户当前要的产物创建或检查短剧、漫剧、人物与场景资产、剧本、对白、钩子、分镜、图片提示词、H3 文戏武戏提示词；阶段可跳过，只加载当前任务需要的文件。关键词：短剧、漫剧、分镜、文戏、武戏、必杀技、降龙十八掌、H3 提示词、多参考 Ref2VA、首尾帧、战力分档、走位、改片、门派发力、属性材质、H3 运镜执行。
 metadata:
-  version: "2.2.0"
+  version: "2.3.0"
   maintainer: YS
   language: zh-CN
 ---
@@ -27,7 +27,7 @@ metadata:
 | --- | --- | --- |
 | 「写一场对手戏 / 对峙 / 告别 / 谈判 / 表白」 | 文戏 | [references/wenxi/rules.md](references/wenxi/rules.md) |
 | 「写打戏 / 降龙十八掌 / 必杀技 / 大招 / 特效」 | 武戏 | [references/wuxi/rules.md](references/wuxi/rules.md) |
-| 「这一镜怎么动 / 运镜能不能叠 / 人物入画能不能航拍」 | 运镜 | [references/yunjing.md](references/yunjing.md) |
+| 「这一镜怎么动 / 运镜能不能叠 / 人物入画能不能航拍」 | 运镜 | [references/yunjing.md](references/yunjing.md) → 要落 H3 写法再看 [references/yunjing-h3.md](references/yunjing-h3.md) |
 
 先按这句话分线，再看下面这张表取细页。两条都沾（比如打斗里有一段对峙），按主产物分，另一条当子页读。
 
@@ -41,6 +41,7 @@ metadata:
 | 分镜、镜头九问、跨镜承接、图片提示词 | [references/board.md](references/board.md) |
 | H3 文戏武戏提示词、模型对照、多段拼接、镜头语言 | [references/prompt.md](references/prompt.md) |
 | 这一镜怎么动、运镜能不能叠加、人物入画时哪些不能用 | [references/yunjing.md](references/yunjing.md) |
+| 运镜在 H3 里怎么写、哪几条要插件才稳、翻车怎么改 | [references/yunjing-h3.md](references/yunjing-h3.md) |
 | 文戏细则（对白、表演、关系、风格） | [references/wenxi/rules.md](references/wenxi/rules.md) |
 | 算生成次数、素材上限、交付关卡、平台口径 | [references/cost.md](references/cost.md) |
 | 武戏总则、动作配速、画面可生成性 | [references/wuxi/rules.md](references/wuxi/rules.md) |

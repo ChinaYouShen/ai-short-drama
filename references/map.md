@@ -18,7 +18,8 @@
 | 八、审稿 | 判据、五维打分、只报告或修正 | [review.md](review.md) | v1.6.0 新增 |
 | 九、分镜 | 镜头表、机位、时长、跨镜承接 | [board.md](board.md) | 已覆盖 |
 | 十、图像与视频提示词 | 静帧、首尾帧、分段、多模型口径 | [story.md](story.md)、[prompt.md](prompt.md)、[prompt.md](prompt.md) | 已覆盖 |
-| 十（补）、运镜选型 | 这一镜怎么动、能不能动、动了会不会打架 | [yunjing.md](yunjing.md) | v1.9.0 新增，70 条 |
+| 十（补）、运镜选型 | 这一镜怎么动、能不能动、动了会不会打架 | [yunjing.md](yunjing.md) | v1.9.0 新增，v2.3.0 扩至 86 条 |
+| 十（补二）、H3 运镜执行 | 运镜在 H3 里怎么落句、哪些要额外插件、翻车怎么改 | [yunjing-h3.md](yunjing-h3.md) | v2.3.0 新增，36 条写法与 7 条门槛 |
 | 十一、武戏与特效 | 招式参数、特效主体、破坏三栏、命中条件 | [wuxi/rules.md](wuxi/rules.md)、references/wuxi/vfx.md | 已覆盖，221 条 |
 | 十一（补）、战力分档 | 打的是人、兵器、能量还是天地，越级怎么修 | [wuxi/tier.md](wuxi/tier.md) | v2.1.0 新增，四档 |
 | 十一（补）、走位与打点 | 四锚点游斗、四维借力、六靶区轮换 | [wuxi/space.md](wuxi/space.md) | v2.1.0 新增 |

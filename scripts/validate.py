@@ -47,8 +47,8 @@ import sys
 import unicodedata
 
 # ── 本技能包的枚举与阈值（改这里就等于改规则，别散落在各文件里）──
-SHOT_SIZES = ["大特写", "特写", "近景", "中近景", "中景", "全景", "远景", "大全景"]
-WIDE_BANNED_FOR_PEOPLE = ["远景", "大全景"]
+SHOT_SIZES = ["大特写", "特写", "近景", "中近景", "中景", "中远景", "全景", "远景", "大全景"]
+WIDE_BANNED_FOR_PEOPLE = ["中远景", "全景", "远景", "大全景"]
 DEATH_WORDS = ("死亡", "毙命", "气绝", "断气", "尸体", "暴毙", "当场死")
 SEVERE_WORDS = ("见骨", "甲胄切开", "胸甲贯穿", "贯穿胸", "断臂", "断腿", "内脏", "吐血", "血泊", "重伤")
 BLOCK_WORDS = ("挡下", "格挡", "架住", "封住", "卸开", "弹开", "偏转", "闪开", "避开", "擦过", "击空", "落空")
@@ -63,7 +63,9 @@ CAMERA_MOVES = ["固定机位", "缓慢推近", "缓慢后移", "横向滑轨", 
                 "月光移动", "霓虹穿梭", "倒影揭示", "材质细节", "史诗开场", "展示环绕", "道具旋转", "坠落慢放",
                 "指尖特写", "环境横移", "云雾穿越", "水面涟漪", "镜头震动", "鱼眼畸变", "眩光闪切", "御剑飞行",
                 "垂直抬升", "能量扩散", "眩晕主观", "窥视孔洞", "渐晕回忆", "叠化慢推", "微距推进", "火光摇曳",
-                "贴地急速滑行", "极速后退"]
+                "贴地急速滑行", "极速后退",
+                "水平摇镜", "垂直摇镜", "纵轴变焦推拉", "变焦推拉", "半环绕", "翻滚", "荷兰角", "移焦", "推加仰",
+                "手持晃动", "视差镜头", "正反打", "双人同框", "双人横移", "过肩推进", "极速变焦", "固定机位"]
 
 # 一镜只许一条主运动：复合术语先剔除，再数主运动词
 CAMERA_COMPOSITES = ["环绕推进", "变焦位移", "旋转下降", "闪避旋转", "兵器跟随", "跳跃跟随", "冲锋低机位",
@@ -409,13 +411,13 @@ def check_storyboard(data):
     if tc_checked and not tc_errors:
         ok("S4 时间码", "%d 个时间码与各镜时长累计一致（容差 %.2fs）" % (tc_checked, TIMECODE_TOLERANCE))
 
-    # 5. 景别枚举 + 人物入画禁远景
+    # 5. 景别枚举 + 人物入画禁中远景及更宽
     for s in shots:
         size = s.get("shotSize")
         if size and size not in SHOT_SIZES:
             warn("S5 景别", "第 %s 镜景别「%s」不在枚举内" % (s.get("number"), size))
         if size in WIDE_BANNED_FOR_PEOPLE and (s.get("characterNames") or []):
-            bad("S5 景别", "第 %s 镜人物入画却用了「%s」，应收紧到近景或中近景" % (s.get("number"), size))
+            bad("S5 景别", "第 %s 镜人物入画却用了「%s」，应收紧到中景及更近（中远景及更宽只给非角色镜头）" % (s.get("number"), size))
 
     # 6. 运镜枚举
     for s in shots:
@@ -434,7 +436,7 @@ def check_storyboard(data):
             bad("S6b 运镜叠加", "第 %s 镜同时写了「%s」，一镜只许一条主运动，需拆镜或删掉一条" % (
                 s.get("number"), "、".join(hits)))
         if any(a in cam for a in CAMERA_AERIAL) and (s.get("characterNames") or []):
-            warn("S6c 航拍入画", "第 %s 镜人物入画却用了航拍/超广角类运镜「%s」，应收紧到近景或改为无人空镜" % (
+            warn("S6c 航拍入画", "第 %s 镜人物入画却用了航拍/超广角类运镜「%s」，应收紧景别或改为非角色镜头（非角色可用全部运镜）" % (
                 s.get("number"), cam))
 
     # 7. 同框人数
@@ -820,6 +822,30 @@ non_diegetic_music:
         for lvl, gate, msg in RESULT:
             if lvl != "PASS":
                 print("  ", lvl, gate, msg)
+        return 1
+
+    wide_people = {
+        "shots": [{"number": 1, "duration": 3.0, "shotSize": "中远景", "camera": "固定机位",
+                   "dialogue": "", "characterNames": ["沈砚"], "sceneName": "柴房"}],
+        "assets": {"characters": ["沈砚"], "scenes": ["柴房"], "props": [], "voices": []},
+    }
+    RESULT.clear()
+    check_storyboard(wide_people)
+    if not any(l == "FAIL" and "S5" in g for l, g, _ in RESULT):
+        print("自检未通过：人物入画写中远景必须拦下")
+        return 1
+    wide_empty = {
+        "shots": [{"number": 1, "duration": 3.0, "shotSize": "中远景", "camera": "航拍俯冲",
+                   "dialogue": "", "characterNames": [], "sceneName": "柴房"}],
+        "assets": {"characters": ["沈砚"], "scenes": ["柴房"], "props": [], "voices": []},
+    }
+    RESULT.clear()
+    check_storyboard(wide_empty)
+    if any(l != "PASS" and ("S5" in g or "S6" in g) for l, g, _ in RESULT):
+        print("自检未通过：非角色镜头写中远景与航拍不得被拦")
+        return 1
+    if not any(l == "PASS" for l, g, _ in RESULT):
+        print("自检未通过：非角色镜头自检无输出")
         return 1
 
     # 每条新检查都要有一个反例，否则就是"看起来查了、其实没查"
