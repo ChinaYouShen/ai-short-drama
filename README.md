@@ -54,6 +54,10 @@
 | H3 与 Seedance 2.5 提示词、模型对照、多段拼接 | `references/prompt.md` |
 | 文戏细则 | `references/wenxi/rules.md` |
 | 文戏六类场景卡（对峙、告白、告别、谈判、争吵、试探）与带台词示例 | `references/wenxi/scenes.md` |
+| 人物演得太假、情绪直给：反向表演三技巧、克制表演词库、AI 易崩替代拍法 | `references/wenxi/acting.md` |
+| 构图怎么摆、七类构图雷区、运镜难度三档、竖屏构图 | `references/composition.md` |
+| 场景四面方位表、三层视觉锚点、光线随方位换算、相连场景缝口 | `references/scene-360.md` |
+| 参考图画风拆解：签名特征、八维、适配后缀 | `references/style.md` |
 | 武戏、特效、选招、参数表 | `references/wuxi/` |
 | 花费、交付关卡、平台口径 | `references/cost.md` |
 | 能力边界 | `references/map.md` |

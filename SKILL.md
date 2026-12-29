@@ -1,8 +1,8 @@
 ---
 name: ai-short-drama
-description: 按用户当前要的产物创建或检查短剧、漫剧、人物与场景资产、剧本、对白、钩子、分镜、图片提示词、H3 文戏武戏提示词；阶段可跳过，只加载当前任务需要的文件。关键词：短剧、漫剧、分镜、文戏、文戏场景卡、武戏、必杀技、降龙十八掌、H3 提示词、多参考 Ref2VA、首尾帧、战力分档、走位、改片、门派发力、属性材质、H3 运镜执行。
+description: 按用户当前要的产物创建或检查短剧、漫剧、人物与场景资产、剧本、对白、钩子、分镜、图片提示词、H3 文戏武戏提示词；阶段可跳过，只加载当前任务需要的文件。关键词：短剧、漫剧、分镜、文戏、文戏场景卡、活人感、表演、武戏、必杀技、降龙十八掌、H3 提示词、多参考 Ref2VA、首尾帧、战力分档、走位、改片、门派发力、属性材质、H3 运镜执行、构图、画风拆解、场景方位。
 metadata:
-  version: "2.4.0"
+  version: "2.5.0"
   maintainer: YS
   language: zh-CN
 ---
@@ -44,6 +44,10 @@ metadata:
 | 运镜在 H3 里怎么写、哪几条要插件才稳、翻车怎么改 | [references/yunjing-h3.md](references/yunjing-h3.md) |
 | 文戏细则（对白、表演、关系、风格） | [references/wenxi/rules.md](references/wenxi/rules.md) |
 | 对峙、告白、告别、谈判、争吵、试探这场戏怎么起怎么收 | [references/wenxi/scenes.md](references/wenxi/scenes.md) |
+| 人物演得太假、情绪直给、要克制表演词库与替代拍法 | [references/wenxi/acting.md](references/wenxi/acting.md) |
+| 构图怎么摆、哪些构图是雷区、运镜难不难、竖屏怎么构 | [references/composition.md](references/composition.md) |
+| 场景要出四周方位图、换机位场景就飘、相连场景怎么缝 | [references/scene-360.md](references/scene-360.md) |
+| 参考图画风怎么拆、签名特征与风格后缀怎么写 | [references/style.md](references/style.md) |
 | 算生成次数、素材上限、交付关卡、平台口径 | [references/cost.md](references/cost.md) |
 | 武戏总则、动作配速、画面可生成性 | [references/wuxi/rules.md](references/wuxi/rules.md) |
 | 这一场能量多大、会不会写越级 | [references/wuxi/tier.md](references/wuxi/tier.md) |
