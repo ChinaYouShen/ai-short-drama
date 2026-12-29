@@ -1,8 +1,8 @@
 ---
 name: ai-short-drama
-description: 按用户当前要的产物创建或检查短剧、漫剧、人物与场景资产、剧本、对白、钩子、分镜、图片提示词、H3 文戏武戏提示词；阶段可跳过，只加载当前任务需要的文件。关键词：短剧、漫剧、分镜、文戏、武戏、必杀技、降龙十八掌、H3 提示词、多参考 Ref2VA、首尾帧、战力分档、走位、改片、门派发力、属性材质、H3 运镜执行。
+description: 按用户当前要的产物创建或检查短剧、漫剧、人物与场景资产、剧本、对白、钩子、分镜、图片提示词、H3 文戏武戏提示词；阶段可跳过，只加载当前任务需要的文件。关键词：短剧、漫剧、分镜、文戏、文戏场景卡、武戏、必杀技、降龙十八掌、H3 提示词、多参考 Ref2VA、首尾帧、战力分档、走位、改片、门派发力、属性材质、H3 运镜执行。
 metadata:
-  version: "2.3.0"
+  version: "2.4.0"
   maintainer: YS
   language: zh-CN
 ---
@@ -43,6 +43,7 @@ metadata:
 | 这一镜怎么动、运镜能不能叠加、人物入画时哪些不能用 | [references/yunjing.md](references/yunjing.md) |
 | 运镜在 H3 里怎么写、哪几条要插件才稳、翻车怎么改 | [references/yunjing-h3.md](references/yunjing-h3.md) |
 | 文戏细则（对白、表演、关系、风格） | [references/wenxi/rules.md](references/wenxi/rules.md) |
+| 对峙、告白、告别、谈判、争吵、试探这场戏怎么起怎么收 | [references/wenxi/scenes.md](references/wenxi/scenes.md) |
 | 算生成次数、素材上限、交付关卡、平台口径 | [references/cost.md](references/cost.md) |
 | 武戏总则、动作配速、画面可生成性 | [references/wuxi/rules.md](references/wuxi/rules.md) |
 | 这一场能量多大、会不会写越级 | [references/wuxi/tier.md](references/wuxi/tier.md) |
@@ -99,7 +100,7 @@ non_diegetic_music: 无配乐。
 2. **越线半寸是「谈崩」的可见证据**。不是靠表情，是靠位置关系——观众看到杯子过了中线，就知道谈判结束了。
 3. 全程固定镜头加一次极轻推近，是因为文戏的张力在停顿里，镜头一动就把停顿打断了。
 
-完整文戏规则（情绪五联、沉默、多人调度、独白）见 [references/wenxi/rules.md](references/wenxi/rules.md)。
+完整文戏规则（情绪五联、沉默、多人调度、独白）见 [references/wenxi/rules.md](references/wenxi/rules.md)；对峙、告白、告别、谈判、争吵、试探六类场景的节拍和带台词的完整示例见 [references/wenxi/scenes.md](references/wenxi/scenes.md)。
 
 ## 武戏示例：降龙十八掌
 

@@ -53,6 +53,7 @@
 | 分镜、镜头九问、承接、图片提示词 | `references/board.md` |
 | H3 与 Seedance 2.5 提示词、模型对照、多段拼接 | `references/prompt.md` |
 | 文戏细则 | `references/wenxi/rules.md` |
+| 文戏六类场景卡（对峙、告白、告别、谈判、争吵、试探）与带台词示例 | `references/wenxi/scenes.md` |
 | 武戏、特效、选招、参数表 | `references/wuxi/` |
 | 花费、交付关卡、平台口径 | `references/cost.md` |
 | 能力边界 | `references/map.md` |
